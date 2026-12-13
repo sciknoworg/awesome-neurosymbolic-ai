@@ -131,6 +131,7 @@ Good entries should expose the benchmark's task, symbolic component, and main ev
 
 - [LLMs4OL Domain Tracks](https://sites.google.com/view/llms4ol2025) - Ontology learning tasks across biomedicine, materials science, earth science, medicine, food, plants, chemistry, and web domains. Tags: `🧪 science` `🕸️ KG` `📝 language` `📏 metrics`.
 - [OAEI Domain Tracks](https://oaei.ontologymatching.org/) - Ontology alignment tracks covering biomedical, biodiversity, ecology, food, pharmacogenomics, archaeology, circular economy, and Knowledge Graph settings. Tags: `🧪 science` `🕸️ KG` `📏 metrics` `🟢 data+code`.
+- [Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning) - Open CC-BY-4.0 neuro-symbolic clinical reasoning & WHO ATC pharmacology KnowledgeModules (34,658 RDF triples, deterministic `[min, max)` rules, provenance traces, and local MCP). Tags: `📚 knowledge-graph`, `🔬 science`, `⚖️ constraints`.
 
 <a id="benchmark-suites-and-generators"></a>
 
