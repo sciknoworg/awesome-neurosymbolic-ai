@@ -121,6 +121,7 @@ Good entries should expose the benchmark's task, symbolic component, and main ev
 - [LogiCity](https://sairlab.org/datasets/logicity/) - Urban simulation benchmark with customizable first-order logic rules for dynamic agents. Tags: `🤖 robotics` `🚗 driving` `✅ constraints` `🔁 OOD` `🟢 data+code`.
 - [MiniGrid](https://github.com/Farama-Foundation/Minigrid) - Configurable gridworld environment for symbolic goals, instruction following, and planning. Tags: `🤖 robotics` `📝 language` `🧩 synthetic` `🟢 data+code`.
 - [Neuro-Symbolic Action Planning](https://michaal94.github.io/project/ns-ap) - Visual manipulation benchmark with symbolic subgoals and action planning. Tags: `🤖 robotics` `🖼️ vision` `✅ constraints` `🔵 paper`.
+- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust benchmark for real-time neuro-symbolic safety-envelope constraint verification and QUBO optimization with C-ABI FFI and ROS 2 wrapper. Tags: `🤖 robotics` `✅ constraints` `📏 metrics` `🟢 data+code`.
 
 ### Autonomous Driving and Safety-Constrained Reasoning
 
